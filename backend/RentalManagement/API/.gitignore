@@ -1,0 +1,119 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Local packages
+packages/
+.packages/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.*.local.json
+secrets.json
+*.key
+*.pem
+*.pfx
+
+# Entity Framework migrations (if using local SQLite for dev)
+Migrations/
+*.db
+*.db-shm
+*.db-wal
+
+# Test coverage and reports
+[Cc]overage/
+OpenCover/
+coverage.xml
+*.trx
+TestResults/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# Publishing
+PublishProfiles/
+*.PublishSettings
+*.azurePubxml
+
+# BeatPulse health checks
+healthchecksdb
+healthchecksdb-journal
+
+# Swagger UI generated files
+swagger.json
+swagger.yaml
+
+# Rider specific
+.idea/
+
+# User-specific VS Code settings
+.vscode/settings.json
+
+# npm/yarn (if using Node tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Local history for Visual Studio Code
+.history/
+.ionide/
+
+# Build folder
+out/
+dist/
