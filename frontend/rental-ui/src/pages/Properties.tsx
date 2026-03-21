@@ -26,9 +26,9 @@ export default function Properties() {
       const res = await apiClient.get("/properties")
       setProperties(res.data)
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Failed to load properties")
+        setError(err instanceof Error ? err.message : "Failed to load properties")
     } finally {
-      setLoading(false)
+        setLoading(false)
     }
   }
 

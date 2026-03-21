@@ -1,6 +1,7 @@
 ﻿using API.Data;
 using API.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace API.Controllers
 {
@@ -16,13 +17,21 @@ namespace API.Controllers
         }
 
         [HttpGet]
-        public IActionResult Get()
+        public async Task<ActionResult<List<Property>>> Get()
         {
-            return Ok(_context.Properties.ToList());
+            return await _context.Properties.ToListAsync();
+        }
+
+        [HttpGet("{id}")]
+        public async Task<ActionResult<Property>> GetProperty(int id)
+        {
+            var property = await _context.Properties.FindAsync(id);
+            if (property == null) return NotFound();
+            return property;
         }
 
         [HttpPost]
-        public IActionResult Create(Property property)
+        public async Task<ActionResult<List<Property>>> CreateProperty(Property property)
         {
             _context.Properties.Add(property);
             _context.SaveChanges();
